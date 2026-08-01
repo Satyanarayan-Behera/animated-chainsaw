@@ -16,8 +16,8 @@
   const PADDLE_SPEED = 6;
   const BALL_RADIUS = 8;
   const INITIAL_BALL_SPEED = 5;
-  const SPEED_INCREASE = 1.03; // per paddle hit
-  const WIN_SCORE = 10;
+  const SPEED_INCREASE = 1.50; // per paddle hit
+  const WIN_SCORE = 5;
 
   const state = {
     leftScore: 0,
